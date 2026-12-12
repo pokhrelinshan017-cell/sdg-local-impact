@@ -1,5 +1,5 @@
 # sdg-local-impact
-# EduConnect Kathmandu
+# KHOJ
 
 Education Consultancy Information and Comparison Platform.
 
