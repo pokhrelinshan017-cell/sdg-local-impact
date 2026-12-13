@@ -1,0 +1,84 @@
+:root {
+    --primary-color: #123B35;
+    --secondary-color: #FFD166;
+    --background-color: #F8F9F5;
+    --text-color: #24332F;
+    --white-color: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Header Design */
+header {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 30px 16px;
+    border-bottom: 4px solid var(--secondary-color);
+}
+
+/* Website Name */
+header h1 {
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: 6px;
+    margin-bottom: 6px;
+    color: var(--white-color);
+}
+
+/* Website Tagline */
+header p {
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: var(--secondary-color);
+}
+
+/* Navigation Bar */
+header nav {
+    display: flex;
+    justify-content: center;
+    allign-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+/* Navigation Links */
+header nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 44px;
+    text-decoration: none;
+    color: var(--white-color);
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Navigation Hover Effect */
+header nav a:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+
+/* Keyboard Accessibility*/
+header nav a:focus-visible {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 4px;
+}
