@@ -59,7 +59,7 @@ header nav {
 header nav a {
     display: inline-flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     min-height: 44px;
     text-decoration: none;
     color: var(--white-color);
@@ -147,6 +147,17 @@ main a:focus-visible {
     border-top: 5px solid var(--secondary-color);
 }
 
+/*Consultancies Section*/
+#consultancies {
+    border-top: 5px solid var(--primary-color);
+}
+
+/*Report Section*/
+#report {
+    border-top: 5px solid var(--secondary-color);
+}
+
+
 /*Consultancy Grid Layout*/
 #consultancy-container {
     display: grid;
@@ -176,7 +187,7 @@ main a:focus-visible {
 }
 
 /* Large Screens */
-@media (min-width: 1224px) {
+@media (min-width: 1024px) {
     header{
         padding: 40px 24px;
     }
@@ -205,4 +216,81 @@ main a:focus-visible {
     #consultancy-container {
         grid-template-columns: repeat(3, 1fr);
     }
+}
+
+/*footer Design*/
+body > footer {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+body > footer p {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+    
+body > footer a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+body > footer a:hover {
+    text-decoration: underline;
+}
+
+body > footer a:focus-visible {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 4px;
+}
+
+/* Consultancy Card */
+.consultancy-card {
+    background-color: var(--background-color);
+    border: 1px solid #DDE5E1;
+    border-radius: 12px;
+    padding: 20px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Consultancy Name */
+
+.consultancy-card h3 {
+    color: var(--primary-color);
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 16px;
+}
+
+/* Consultancy Details */
+.consultancy-card p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.consultancy-card p:last-child{
+    margin-bottom: 0;
+}
+
+/* Cosultancy Card */
+.consultancy-card{
+    background: linear-gradient(
+        135deg,
+        #FFF3B0 0%,
+        #FFD0A3 50%,
+        #E4D7FF 100%
+    );
+
+    border: 1px solid #D8CCE6;
+    border-radius: 12px;
+    padding: 20 px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+
+    box-shadow: 0 4px 14px rgba(18, 59, 53, 0.08);
 }

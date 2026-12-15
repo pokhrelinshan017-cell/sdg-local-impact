@@ -1,0 +1,122 @@
+[
+    {
+        "name": "Bravo International Education Pvt. Ltd.",
+        "address": "Putalisadak 28, Kathmandu",
+        "area": "Putalisadak",
+        "studyDestinations": ["Canada", "Australia", "USA", "UK", "New Zealand", "Cyprus"],
+        "serviceCharge": 20000,
+        "openingHours": "Sunday to Friday, 10:00 AM - 5:00 PM"
+    },
+    {
+        "name": "Global Education Consultancy",
+        "address": "New Baneshwor, Kathmandu",
+        "area": "New Baneshwor",
+        "studyDestinations": ["USA", "UK", "Australia", "Canada", "Germany"],
+        "serviceCharge": 15000,
+        "openingHours": "Sunday to Friday, 9:00 AM - 6:00 PM"
+    },
+    {
+        "name": "Apace International Institute Pvt. Ltd.",
+        "address": "Putalisadak 28, Kathmandu",
+        "area": "Putalisadak",
+        "studyDestinations": ["USA", "UK", "Australia", "New Zealand"],
+        "serviceCharge": 15000,
+        "openingHours": "Sunday to Friday, 10:00 AM - 6:00 PM"
+    },
+    {
+        "name": "Neo Valley Education",
+        "address": "Putalisadak 28, Kathmandu",
+        "area": "Putalisadak",
+        "studyDestinations": ["USA", "UK", "Australia", "New Zealand", "Canada", "France", "Sweden", "Italy", "Malta"],
+        "serviceCharge": 10000,
+        "openingHours": "Sunday to Friday, 10:00 AM - 4:00 PM"
+    },
+    {
+        "name": "Platinum Educational Consultancy Pvt. Ltd.",
+        "address": "Dillibazar 32, Kathmandu",
+        "area": "Dillibazar",
+        "studyDestinations": ["Cyprus", "Croatia", "Hungary", "Italy", "Australia"],
+        "serviceCharge": 20000,
+        "openingHours": "Sunday to Friday, 10:00 AM - 6:30 PM"
+    },
+    {
+        "name": "Shine Educational Consultancy",
+        "address": "Dillibazar 32, Kathmandu",
+        "area": "Dillibazar",
+        "studyDestinations": ["South Korea", "Japan", "Austria", "USA", "Australia"],
+        "serviceCharge": 15000,
+        "openingHours": "Sunday to Friday, 10:00 AM - 4:30 PM"
+    },
+    {
+        "name": "Horizon Global Education Pvt. Ltd.",
+        "address": "Baghbazar, Kathmandu",
+        "area": "Baghbazar",
+        "studyDestinations": ["South Korea", "Japan", "Austria", "USA", "France", "Spain", "Georgia"],
+        "serviceCharge": 10000,
+        "openingHours": "Sunday to Friday, 10:00 AM - 4:30 PM"
+    },
+    {
+        "name": "Education Planet Pvt. Ltd.",
+        "address": "Baghbazar, Kathmandu",
+        "area": "Baghbazar",
+        "studyDestinations": ["Australia", "Canada", "UK", "USA", "New Zealand"],
+        "serviceCharge": 15000,
+        "openingHours": "Sunday to Friday, 10:00 AM - 6:00 PM"
+    },
+    {
+        "name": "PTC Learning Institute",
+        "address": "New Baneshwor, Kathmandu",
+        "area": "New Baneshwor",
+        "studyDestinations": ["UK", "USA", "Australia"],
+        "serviceCharge": 7000,
+        "openingHours": "Sunday to Friday, 11:00 AM - 7:00 PM"
+    },
+    {
+        "name": "Grace International",
+        "address": "New Baneshwor, Kathmandu",
+        "area": "New Baneshwor",
+        "studyDestinations": ["UK", "USA", "Australia", "Canada", "New Zealand"],
+        "serviceCharge": 15000,
+        "openingHours": "Sunday to Friday, 10:00 AM - 6:00 PM"
+    },
+    {
+        "name": "Career Consult Pvt. Ltd.",
+        "address": "New Baneshwor, Kathmandu",
+        "area": "New Baneshwor",
+        "studyDestinations": ["UK", "USA", "Australia", "Canada", "New Zealand"],
+        "serviceCharge": 15000,
+        "openingHours": "Sunday to Friday, 10:00 AM - 6:00 PM"
+    },
+    {
+        "name": "SRI Education Consultancy",
+        "address": "Dillibazar, Kathmandu",
+        "area": "Dillibazar",
+        "studyDestinations": ["UK", "USA", "Australia", "Canada", "New Zealand", "Japan", "Finland", "Netherlands", "Cyprus", "Sweden", "Malta"],
+        "serviceCharge": 10000,
+        "openingHours": "Sunday to Friday, 10:00 AM - 7:00 PM"
+    },
+    {
+        "name": "Pacific International Study Abroad Consultancy",
+        "address": "Baghbazar 31, Kathmandu",
+        "area": "Baghbazar",
+        "studyDestinations": ["USA", "UK", "Canada", "Australia", "New Zealand", "Finland"],
+        "serviceCharge": 10000,
+        "openingHours": "Sunday to Friday, 10:00 AM - 5:00 PM"
+    },
+    {
+        "name": "Tithonus Education Consultancy",
+        "address": "Putalisadak 28, Kathmandu",
+        "area": "Putalisadak",
+        "studyDestinations": ["Malta", "Indonesia", "Malaysia", "UAE"],
+        "serviceCharge": 0,
+        "openingHours": "Monday to Friday, 11:00 AM - 4:00 PM"
+    },
+    {
+        "name": "J and B Global Education Consultancy",
+        "address": "Dillibazar 32, Kathmandu",
+        "area": "Dillibazar",
+        "studyDestinations": ["Dubai", "Denmark", "Cyprus", "Canada", "Australia", "UK", "USA"],
+        "serviceCharge": 5000,
+        "openingHours": "Sunday to Friday, 10:00 AM - 5:00 PM"
+    }
+]
