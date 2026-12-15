@@ -281,9 +281,9 @@ body > footer a:focus-visible {
 .consultancy-card{
     background: linear-gradient(
         135deg,
-        #FFF3B0 0%,
-        #FFD0A3 50%,
-        #E4D7FF 100%
+        #d0f994 0%,
+        #d4f5f6 50%,
+        #f9f7fc 100%
     );
 
     border: 1px solid #D8CCE6;
@@ -293,4 +293,250 @@ body > footer a:focus-visible {
     overflow-wrap: anywhere;
 
     box-shadow: 0 4px 14px rgba(18, 59, 53, 0.08);
+}
+
+/* Search, area filter and sorting controls */
+.consultancy-controls {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin: 20px 0;
+}
+
+.filter-field {
+    min-width: 0;
+}
+
+.filter-field label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.filter-field input,
+.filter-field select {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    font: inherit;
+    color: var(--text-color);
+    background-color: var(--white-color);
+}
+
+.filter-field input:focus-visible,
+.filter-field select:focus-visible {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 3px;
+}
+
+/* Arrange controls in one row on wider screens */
+@media (min-width: 768px) {
+    .consultancy-controls {
+        grid-template-columns: 2fr 1fr 1fr;
+    }
+}
+
+/* Smooth glow effect on consultancy cards */
+.consultancy-card {
+    transition: box-shadow 0.2s ease;
+}
+
+/* Glow when hovered or focused */
+.consultancy-card:hover,
+.consultancy-card:focus-visible,
+.consultancy-card:focus-within {
+    box-shadow:
+        0 0 0 2px rgba(18, 59, 53, 0.18),
+        0 0 18px rgba(79, 160, 112, 0.30);
+}
+
+/* Clear outline for keyboard navigation */
+.consultancy-card:focus-visible {
+    outline: 3px solid var(--primary-color, #123B35);
+    outline-offset: 4px;
+}
+
+/* Respect the user's reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+    .consultancy-card {
+        transition: none;
+    }
+}
+
+/* Summary of the matching consultancy records */
+.consultancy-summary {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.consultancy-summary p {
+    margin: 0;
+    padding: 16px;
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    background-color: var(--background-color);
+}
+
+.consultancy-summary strong {
+    display: block;
+    margin-top: 6px;
+    color: var(--primary-color);
+    font-size: 24px;
+}
+
+/* Show the two summary boxes side by side */
+@media (min-width: 768px) {
+    .consultancy-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Favourite button */
+.favourite-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    width: fit-content;
+
+    min-height: 32px;
+    margin-top: 10px;
+    padding: 5px 10px;
+
+    border: 1px solid var(--primary-color);
+    border-radius: 6px;
+    background-color: var(--white-color);
+    color: var(--primary-color);
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+}
+
+/* Saved favourite */
+.favourite-button[aria-pressed="true"] {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+/* Keyboard focus */
+.favourite-button:focus-visible {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 4px;
+}
+
+/* Save/remove feedback */
+#favourites-status {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* Let the Report section use the full main grid width */
+#Report,
+#report {
+    grid-column: 1 / -1;
+}
+
+/* Report form layout */
+#report-form {
+    margin-top: 20px;
+}
+
+.report-fields {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.report-field {
+    min-width: 0;
+}
+
+#report-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+#report-form input,
+#report-form select {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    background-color: var(--white-color);
+    color: var(--text-color);
+    font: inherit;
+}
+
+/* Instructions and validation messages */
+#report-form .field-help,
+#report-form .field-error {
+    margin: 6px 0 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+#report-form .field-error {
+    color: #b42318;
+    font-weight: 600;
+}
+
+#report-form .field-error:empty {
+    display: none;
+}
+
+#report-form [aria-invalid="true"] {
+    border-color: #b42318;
+}
+
+/* Submit button */
+#submit-report {
+    width: fit-content;
+    min-height: 44px;
+    margin-top: 20px;
+    padding: 10px 18px;
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#submit-report:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* Keyboard focus */
+#report-form input:focus-visible,
+#report-form select:focus-visible,
+#submit-report:focus-visible {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 3px;
+}
+
+#report-form #report-status {
+    margin-top: 16px;
+    font-weight: 600;
+}
+
+/* Two columns on wider screens */
+@media (min-width: 768px) {
+    .report-fields {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }

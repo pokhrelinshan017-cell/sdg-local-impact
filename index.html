@@ -8,49 +8,280 @@
     </head>
 
     <body>
-       <header id="home">
-        <h1>KHOJ</h1>
-        <p>Find Guidance. Make Informed Choices.</p>
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#sdg">SDG 4 </a>
-            <a href="#consultancies">Consultancies</a>
-            <a href="#report">Report</a>
-        </nav>
-       </header>
-       <main>
-        <section id="about">
-            <h2>About KHOJ</h2>
-            <p>KHOJ helps students find and compare education
-                consultancies in Kathmandu. It brings information
-                about counselling services, study destinations,
-                fees and opening schedules together in one place.</p>
-                <p>The project covers Putalisadak, New Baneshwor, Dillibazar and Bagbazar areas.</p>
-        </section>
-        <section id="sdg">
-            <h2>SDG 4: Quality Education</h2>
-            <p>Students often need to visit several education consultancies before finding suitable guidance. This can take time and increase travel expenses.</p>
-            <p>KHOJ supports SDG target 4.3 by making information about higher education opportunities and guidance more accessible to students.</p>
-            <a href="https://sdgs.un.org/goals/goal4" target="_blank">Learn more about SDG 4</a>
-        </section>
-        <section id="consultancies">
-            <h2>Find Education Consultancies</h2>
-            <p>Explore education consultancies across Kathmandu.</p>
-            <div id="consultancy-container"></div>
-        </section>  
-        <section id="report">
-            <h2>Report a New Consultancy or Update</h2>
-            <p>Help us keep consultancy information accurate and up-to-date.</p>
-        </section>
-       </main>
-       <footer>
-        <p>&copy; 2024 KHOJ. All rights reserved.</p>
-        <p>SDG 4: Quality Education</p>
-        <a href="#home">Back to top</a>
-       </footer>
-       <script src="script.js"></script>
+        <header id="home">
+            <h1>KHOJ</h1>
+            <p>Find Guidance. Make Informed Choices.</p>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#sdg">SDG 4</a>
+                <a href="#consultancies">Consultancies</a>
+                <a href="#report">Report</a>
+            </nav>
+        </header>
+
+        <main>
+            <section id="about">
+                <h2>About KHOJ</h2>
+
+                <p>
+                    KHOJ helps students find and compare education consultancies
+                    in Kathmandu. It brings information about counselling
+                    services, study destinations, fees and opening schedules
+                    together in one place.
+                </p>
+
+                <p>
+                    The project covers Putalisadak, New Baneshwor, Dillibazar
+                    and Baghbazar areas.
+                </p>
+            </section>
+
+            <section id="sdg">
+                <h2>SDG 4: Quality Education</h2>
+
+                <p>
+                    Students often need to visit several education consultancies
+                    before finding suitable guidance. This can take time and
+                    increase travel expenses.
+                </p>
+
+                <p>
+                    KHOJ supports SDG target 4.3 by making information about
+                    higher education opportunities and guidance more
+                    accessible to students.
+                </p>
+
+                <a href="https://sdgs.un.org/goals/goal4" target="_blank">
+                    Learn more about SDG 4
+                </a>
+            </section>
+
+            <section id="consultancies">
+                <h2>Find Education Consultancies</h2>
+                <p>Explore education consultancies across Kathmandu.</p>
+
+                <div class="consultancy-controls">
+                    <div class="filter-field">
+                        <label for="search-input">
+                            Search consultancies
+                        </label>
+
+                        <input
+                            type="search"
+                            id="search-input"
+                            placeholder="Name, address or study destination"
+                        >
+                    </div>
+
+                    <div class="filter-field">
+                        <label for="area-filter">Filter by area</label>
+
+                        <select id="area-filter">
+                            <option value="all">All areas</option>
+                            <option value="Putalisadak">Putalisadak</option>
+                            <option value="New Baneshwor">New Baneshwor</option>
+                            <option value="Dillibazar">Dillibazar</option>
+                            <option value="Baghbazar">Baghbazar</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-field">
+                        <label for="sort-order">
+                            Sort by application charge
+                        </label>
+
+                        <select id="sort-order">
+                            <option value="default">Default order</option>
+                            <option value="charge-asc">Low to high</option>
+                            <option value="charge-desc">High to low</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div
+                    class="consultancy-summary"
+                    role="status"
+                    aria-live="polite"
+                    aria-atomic="true"
+                >
+                    <p>
+                        Matching consultancies
+                        <strong id="summary-count">0</strong>
+                    </p>
+
+                    <p>
+                        Average application charge
+                        <strong id="summary-average">Not available</strong>
+                    </p>
+                </div>
+
+                <p
+                    id="favourites-status"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+
+                <div id="consultancy-container"></div>
+            </section>
+
+            <section id="report">
+                <h2>Add a New Consultancy</h2>
+
+                <p>
+                    All fields are required. Added entries will be saved
+                    in this browser.
+                </p>
+
+                <form id="report-form" novalidate>
+                    <div class="report-fields">
+                        <div class="report-field">
+                            <label for="report-name">Consultancy name</label>
+
+                            <input
+                                type="text"
+                                id="report-name"
+                                name="name"
+                                required
+                                aria-describedby="report-name-error"
+                            >
+
+                            <p
+                                id="report-name-error"
+                                class="field-error"
+                            ></p>
+                        </div>
+
+                        <div class="report-field">
+                            <label for="report-address">Address</label>
+
+                            <input
+                                type="text"
+                                id="report-address"
+                                name="address"
+                                required
+                                aria-describedby="report-address-error"
+                            >
+
+                            <p
+                                id="report-address-error"
+                                class="field-error"
+                            ></p>
+                        </div>
+
+                        <div class="report-field">
+                            <label for="report-area">Area</label>
+
+                            <select
+                                id="report-area"
+                                name="area"
+                                required
+                                aria-describedby="report-area-error"
+                            >
+                                <option value="">Choose an area</option>
+                                <option value="Putalisadak">Putalisadak</option>
+                                <option value="New Baneshwor">New Baneshwor</option>
+                                <option value="Dillibazar">Dillibazar</option>
+                                <option value="Baghbazar">Baghbazar</option>
+                            </select>
+
+                            <p
+                                id="report-area-error"
+                                class="field-error"
+                            ></p>
+                        </div>
+
+                        <div class="report-field">
+                            <label for="report-charge">
+                                Application charge (Rs.)
+                            </label>
+
+                            <input
+                                type="number"
+                                id="report-charge"
+                                name="serviceCharge"
+                                min="0"
+                                step="0.01"
+                                inputmode="decimal"
+                                required
+                                aria-describedby="report-charge-help report-charge-error"
+                            >
+
+                            <p id="report-charge-help" class="field-help">
+                                Enter 0 only when there is no application charge.
+                            </p>
+
+                            <p
+                                id="report-charge-error"
+                                class="field-error"
+                            ></p>
+                        </div>
+
+                        <div class="report-field">
+                            <label for="report-destinations">
+                                Study destinations
+                            </label>
+
+                            <input
+                                type="text"
+                                id="report-destinations"
+                                name="studyDestinations"
+                                placeholder="Australia, Canada, UK"
+                                required
+                                aria-describedby="report-destinations-help report-destinations-error"
+                            >
+
+                            <p id="report-destinations-help" class="field-help">
+                                Separate destinations with commas.
+                            </p>
+
+                            <p
+                                id="report-destinations-error"
+                                class="field-error"
+                            ></p>
+                        </div>
+
+                        <div class="report-field">
+                            <label for="report-hours">
+                                Opening days and hours
+                            </label>
+
+                            <input
+                                type="text"
+                                id="report-hours"
+                                name="openingHours"
+                                placeholder="Sunday to Friday, 10:00 AM - 5:00 PM"
+                                required
+                                aria-describedby="report-hours-error"
+                            >
+
+                            <p
+                                id="report-hours-error"
+                                class="field-error"
+                            ></p>
+                        </div>
+                    </div>
+
+                    <button type="submit" id="submit-report" disabled>
+                        Add consultancy
+                    </button>
+
+                    <p
+                        id="report-status"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 KHOJ. All rights reserved.</p>
+            <p>SDG 4: Quality Education</p>
+            <a href="#home">Back to top</a>
+        </footer>
+
+        <script src="script.js"></script>
     </body>
 </html>
-
-   
