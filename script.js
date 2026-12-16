@@ -481,6 +481,17 @@ setupConsultancyFilters(allConsultancies);
     }
     catch (error) {
         console.error('Error loading consultancies:', error);
+
+        const container = document.querySelector(
+            "#consultancy-container"
+        );
+
+        container.textContent =
+            "Sorry, consultancy data could not be loaded. Please try again.";
+        
+        document.querySelector("#summary-count").textContent = 0;
+
+        document.querySelector("#summary-average").textContent = "Not available";
     }   
 };
 
@@ -519,7 +530,7 @@ cardContainer.addEventListener("click", (event) => {
         favouritesStatus.textContent = isSaved
             ? `${button.dataset.name} saved to favourites.`
             : `${button.dataset.name} removed from favourites.`;
-    } catch (error) {
+    }   catch (error) {
         console.error("Could not save favourites:", error);
 
         favouritesStatus.textContent =
