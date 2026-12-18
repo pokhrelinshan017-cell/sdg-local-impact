@@ -75,9 +75,13 @@ New records submitted through the form are stored in the user's browser using lo
 
 ## Live Website
 
-The website will be published through GitHub Pages.
+## Live Website
 
-**Repository:** https://github.com/pokhrelinshan017-cell/sdg-local-impact
+KHOJ is published using GitHub Pages.
+
+**Live Website:** https://pokhrelinshan017-cell.github.io/sdg-local-impact/
+
+**GitHub Repository:** https://github.com/pokhrelinshan017-cell/sdg-local-impact
 
 ## Author
 
