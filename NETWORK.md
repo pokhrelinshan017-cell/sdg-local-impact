@@ -33,8 +33,6 @@ The Network panel also showed successful responses for CSS and JavaScript files.
 
 ![JSON Network Request](network-json.png)
 
-![DNS Lookup](network-dns.png)
-
 ## 3. Response Headers
 
 I observed the following response headers in Opera Developer Tools.
