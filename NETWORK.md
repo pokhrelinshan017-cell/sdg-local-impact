@@ -29,9 +29,10 @@ The Network panel also showed successful responses for CSS and JavaScript files.
 
 ### Network Evidence
 
-![Main Page Network Request](network-page.png)
+![Main Page Network Request](./network-page.png)
 
-![JSON Network Request](network-json.png)
+![JSON Network Request](./network-json.png)
+
 
 ## 3. Response Headers
 
@@ -100,7 +101,7 @@ The DNS lookup returned a non-authoritative answer. Opera Developer Tools showed
 
 ### DNS Evidence
 
-![DNS Lookup](network-dns.png)
+![DNS Lookup](./network-dns.png)
 
 ## 7. Static or Dynamic Website?
 
